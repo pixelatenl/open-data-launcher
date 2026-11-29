@@ -63,6 +63,23 @@ export function PhotoCreditsDrawer() {
           </a>
           .
         </li>
+        <li className="text-xs">
+          Photo by{" "}
+          <a
+            className="underline underline-offset-2 hover:text-foreground"
+            href="https://unsplash.com/@nrdoherty"
+          >
+            Nicholas Doherty
+          </a>{" "}
+          on{" "}
+          <a
+            className="underline underline-offset-2 hover:text-foreground"
+            href="https://unsplash.com/photos/white-electic-windmill-pONBhDyOFoM"
+          >
+            Unsplash
+          </a>
+          .
+        </li>
       </ul>
     </Drawer>
   );
