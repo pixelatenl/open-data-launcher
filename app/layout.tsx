@@ -56,6 +56,15 @@ export default function RootLayout({ children }: { children: ReactNode }) {
     <html lang="en" suppressHydrationWarning>
       <head>
         <script dangerouslySetInnerHTML={{ __html: themeInitScript }} />
+        {/* The splash background is a CSS background-image, which browsers
+            discover late; preload it so it starts fetching with priority
+            alongside the stylesheet instead of after it. */}
+        <link
+          rel="preload"
+          as="image"
+          href="/background.jpg"
+          fetchPriority="high"
+        />
       </head>
       <body className="flex min-h-screen flex-col bg-depth text-foreground antialiased">
         <a href="#main" className="skip-link">
