@@ -7,7 +7,7 @@ import { themeInitScript } from "@/lib/theme";
 export const metadata: Metadata = {
   metadataBase: new URL("https://opendata.pixelate.nl"),
   title: {
-    default: "Open Data Project — The stories hiding in public data.",
+    default: "Open Data Project: The stories hiding in public data.",
     template: "%s · Open Data Project",
   },
   description:
@@ -20,7 +20,7 @@ export const metadata: Metadata = {
     url: "https://opendata.pixelate.nl",
     siteName: "Open Data Project",
     locale: "en",
-    title: "Open Data Project — The stories hiding in public data.",
+    title: "Open Data Project: The stories hiding in public data.",
     description:
       "Public data, charted one question at a time. Built by Pixelate.",
     images: [
@@ -34,7 +34,7 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Open Data Project — The stories hiding in public data.",
+    title: "Open Data Project: The stories hiding in public data.",
     description: "Public data, charted one question at a time. Built by Pixelate.",
     images: ["/og-image.png"],
   },

@@ -8,7 +8,7 @@ family header.
 
 ## Stack
 
-- Next.js (App Router) with `output: 'export'` — fully static, exported to `out/`.
+- Next.js (App Router) with `output: 'export'`, fully static, exported to `out/`.
 - React 19, TypeScript, Tailwind CSS v4 with shadcn/ui token conventions
   (CSS custom properties on `:root` and `.dark` in `app/globals.css`).
 - `lucide-react` for icons only. No chart libraries, no other runtime dependencies,
@@ -34,14 +34,14 @@ served from the `deploy` branch at <https://opendata.pixelate.nl>.
 
 ## Structure
 
-- `app/` — App Router entry: `layout.tsx` (metadata, theme bootstrap), `page.tsx`
+- `app/`, App Router entry: `layout.tsx` (metadata, theme bootstrap), `page.tsx`
   (sections + JSON-LD), `robots.ts`, `sitemap.ts`, `icon.png`, `apple-icon.png`.
-- `components/` — family footer, pixel grid logo, theme switcher, the full-viewport
+- `components/`, family footer, pixel grid logo, theme switcher, the full-viewport
   splash (headerless launcher), and the page sections (projects, workbench spotlight).
-- `lib/projects.ts` — the typed project array. **Adding a project is a one-entry
+- `lib/projects.ts`, the typed project array. **Adding a project is a one-entry
   change** there; entries with status `live` render as clickable tiles, the rest as
   non-linked placeholders.
-- `public/og-image.png` — Open Graph image (1200x630, pixel grid on the brand gradient;
+- `public/og-image.png`, Open Graph image (1200x630, pixel grid on the brand gradient;
   generated as a static PNG because OG consumers need raster images).
 
 ## Theming
