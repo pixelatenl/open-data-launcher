@@ -53,10 +53,12 @@ export const projects: Project[] = [
   },
   {
     name: "Green Grid Atlas",
-    status: "in-research",
-    motif: "grid",
+    status: "live",
+    url: "https://grid-atlas.pixelate.nl",
+    screenshot: "/images/project-green-grid-atlas.jpg",
+    screenshotAlt: "White offshore wind turbines at sea",
     description:
-      "The Dutch and European electricity grid on open grid data: where power flows, and where the grid strains.",
+      "When the Dutch power grid runs greenest, charted hour by hour from open European grid data.",
   },
   {
     name: "Housing and Energy Transition Explorer",
